@@ -1,0 +1,47 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+django = "*"
+djangorestframework = "*"
+django-cors-headers = "*"
+gunicorn = "*"
+django-rest-knox = "*"
+djangorestframework-simplejwt = "*"
+celery = "*"
+django-celery-results = "*"
+gevent = "*"
+django-celery-beat = "*"
+pywhatkit = "*"
+flask = "*"
+pandas = "*"
+xlsxwriter = "*"
+reportlab = "*"
+tzdata = "*"
+psycopg2 = "*"
+flower = "*"
+django-tenants = "*"
+tenant-schemas-celery = "*"
+python-telegram-bot = "*"
+django-environ = "*"
+cffi = "*"
+django-rest-passwordreset = "*"
+daphne = "*"
+channels = "*"
+channels-rabbitmq = "*"
+openpyxl = "*"
+xlsx2html = {editable = true, ref = "dev", git = "https://github.com/Apkawa/xlsx2html.git"}
+xhtml2pdf = "*"
+weasyprint = "*"
+pypdf = "*"
+paho-mqtt = "*"
+mqttasgi = "*"
+msgpack = "*"
+langchain = {extras = ["google-genai"], version = "*"}
+
+[dev-packages]
+
+[requires]
+python_version = "3.10"
